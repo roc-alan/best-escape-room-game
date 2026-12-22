@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Escape the Drowned Light — a lighthouse escape room</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #05090f; height: 100%; overflow: hidden; }
+  body { display: grid; place-items: center; font-family: Georgia, 'Times New Roman', serif; }
+  #stage { position: relative; width: min(100vw, 160vh); aspect-ratio: 8 / 5; }
+  canvas { width: 100%; height: 100%; display: block; cursor: pointer; background: #0a1420;
+           box-shadow: 0 0 90px rgba(0,0,0,.9), 0 0 0 1px #1d2c3d; }
+  #fallback { color: #cfe3f2; text-align: center; padding: 2rem; display: none; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="1280" height="800" aria-label="Escape the Drowned Light, a point-and-click escape room"></canvas>
+  <p id="fallback">This escape room needs a browser with canvas and JavaScript enabled.</p>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
